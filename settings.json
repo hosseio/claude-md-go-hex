@@ -1,3 +1,10 @@
 {
-  "alwaysThinkingEnabled": false
+  "skipDangerousModePermissionPrompt": true,
+  "permissions": {
+    "allow": [
+      "Read(**/.claude/**)",
+      "Write(**/.claude/**)",
+      "Edit(**/.claude/**)"
+    ]
+  }
 }
